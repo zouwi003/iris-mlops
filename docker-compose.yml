@@ -36,7 +36,7 @@ services:
     build: ./frontend
     image: iris-mlops/frontend:${TAG:-latest}
     ports:
-      - "8080:80"
+      - "8090:80"
     depends_on:
       backend:
         condition: service_healthy
